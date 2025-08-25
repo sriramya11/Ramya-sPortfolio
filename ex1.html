@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Ramya Eeli | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      background: #f8f9fa;
+    }
+
+    /* Navbar */
+    nav {
+      background: #0d1b2a;
+    }
+    nav a {
+      color: white !important;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #00cfff !important;
+    }
+
+    /* Home Section */
+    .home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0d1b2a, #1b263b);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .home img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 4px solid #00cfff;
+      position: relative;
+      z-index: 1;
+      animation: floatImg 4s ease-in-out infinite;
+    }
+    .home .btn-primary {
+      background: #00cfff;
+      border: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .home .btn-primary:hover {
+      background: #00a6d6;
+    }
+
+    /* Animated Background Circles */
+    .home .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(0, 207, 255, 0.2);
+      animation: float 8s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-30px) rotate(180deg); }
+    }
+
+    /* Floating profile image animation */
+    @keyframes floatImg {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 20px;
+    }
+
+    /* Skills */
+    .skills span {
+      display: inline-block;
+      background: #e9ecef;
+      padding: 8px 15px;
+      margin: 6px;
+      border-radius: 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .skills span:hover {
+      background: #00cfff;
+      color: white;
+    }
+
+    /* Projects Cards */
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: none;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    }
+    .card img {
+      border-radius: 10px;
+    }
+
+    /* Education Cards */
+    .edu-card {
+      background: linear-gradient(135deg, #e0f7ff, #ffffff);
+      padding: 25px 20px;
+      width: 280px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .edu-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .edu-icon {
+      color: #00cfff;
+    }
+
+    /* Contact Form */
+    form {
+      transition: all 0.3s ease;
+    }
+    form:hover {
+      transform: scale(1.02);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1b2a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      margin: 0 10px;
+      font-size: 28px;
+      color: white;
+      transition: 0.3s;
+    }
+    footer a:hover {
+      color: #00cfff;
+    }
+
+    .highlight {
+      color: #00cfff;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand text-white fw-bold" href="#">Ramya Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon bg-light"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <section class="home" id="home">
+    <div class="position-relative text-center">
+      <img src="C:\Users\sri ramya\Downloads\ramya\profile-pic (1).png" alt="Sri Ramya" data-aos="fade-down" data-aos-delay="100">
+      <h1 class="fw-bold mt-3" data-aos="fade-up" data-aos-delay="200">Sri Ramya Eeli</h1>
+      <h4 class="text-white mt-2" data-aos="fade-up" data-aos-delay="400">Aspiring Data Analyst | Final Year B.Tech Student</h4>
+      <p class="text-white mt-3" data-aos="fade-up" data-aos-delay="600">
+        Passionate about turning data into insights using <span class="highlight">Python, SQL, Power BI, and Excel</span>.
+      </p>
+      <a href="#contact" class="btn btn-primary btn-lg mt-3" data-aos="fade-up" data-aos-delay="800">Hire Me / Contact</a>
+
+      <!-- Social Icons -->
+      <div class="mt-4" data-aos="fade-up" data-aos-delay="1000">
+        <a href="https://www.linkedin.com/in/sri-ramya-eeli-39322a291/" target="_blank" class="mx-2 text-white fs-4"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/sriramya11" target="_blank" class="mx-2 text-white fs-4"><i class="fab fa-github"></i></a>
+        <a href="mailto:sriramyaeeli@gmail.com" class="mx-2 text-white fs-4"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- About -->
+<section id="about" class="container">
+  <h2 class="text-center mb-4">About Me</h2>
+  <p>
+    I am Sri Ramya Eeli, a final-year B.Tech student at ISTS with a passion for data analytics. Skilled in 
+    <span class="highlight">Python, SQL, Power BI, and Excel</span>, I enjoy transforming raw data into actionable insights and building dashboards that drive decisions.
+  </p>
+  <p>
+    Beyond academics and projects, I run a YouTube channel, 
+    <a href="https://www.youtube.com/@Sriramya11" target="_blank" class="highlight">Ramya Edutech</a>, 
+    where I share tutorials, project guides, free courses, and tips on certifications and internships. My mission is to help students and aspiring professionals gain practical skills and succeed in the tech world.
+  </p>
+  <p>In addition to my technical expertise, I enjoy working on real-world projects that challenge me to apply my skills in meaningful ways. I have hands-on experience in developing dashboards, creating predictive models, and performing advanced SQL queries to solve business-related problems.
+
+My long-term career goal is to work as a Data Analyst in a organization, where I can contribute to impactful projects, continue learning emerging technologies, and grow into a data-driven professional who empowers organizations with insights.</p>
+  <p>
+    My long-term career goal is to work as a Data Analyst in a reputed MNC where I can contribute to impactful projects, continue learning emerging technologies, and grow into a data-driven professional who empowers organizations with insights.
+  </p>
+</section>
+
+  <!-- Education -->
+  <section id="education" class="py-5" style="background: #f0f4f8;">
+    <div class="container">
+      <h2 class="text-center mb-5" style="font-weight:700; color:#0d1b2a;">Education</h2>
+      <div class="d-flex justify-content-center flex-wrap gap-4">
+        <div class="edu-card" data-aos="fade-up">
+          <div class="edu-icon mb-3"><i class="fas fa-school fa-2x"></i></div>
+          <h5>Suryachandra E.M. High School</h5>
+          <p>Strong foundation in science and mathematics.</p>
+          <span class="text-muted">Completed in 2019</span>
+        </div>
+
+        <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="edu-icon mb-3"><i class="fas fa-user-graduate fa-2x"></i></div>
+          <h5>Aditya Junior College</h5>
+          <p>Focused on Mathematics, Physics, and Computer Science.</p>
+          <span class="text-muted">Completed in 2021</span>
+        </div>
+
+        <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="edu-icon mb-3"><i class="fas fa-laptop-code fa-2x"></i></div>
+          <h5>B.Tech in Computer Science</h5>
+          <p>Pursuing final year with specialization in Data Analytics, Python, SQL, Power BI, and Excel.</p>
+          <span class="text-muted">2022 - 2026 (Expected)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="text-center mb-4">Skills</h2>
+      <div class="skills text-center">
+        <span>Python (NumPy, Pandas, Matplotlib, Seaborn)</span>
+        <span>SQL</span>
+        <span>Excel</span>
+        <span>Power BI</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Bootstrap</span>
+        <span>JavaScript</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card p-3">
+            <img src="project1.jpg" class="img-fluid" alt="Sentiment Analysis">
+            <h5 class="mt-3">Sentimental Analysis on Restaurant Reviews</h5>
+            <p>Built an NLP model using Python, NumPy, and Pandas to classify restaurant reviews as positive or negative.</p>
+            <a href="https://github.com/sriramya11/machine-learning-projects/blob/main/Sentiment_Analysis%20_code.ipynb" target="_blank" class="btn btn-dark btn-sm">View on GitHub</a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-3">
+            <img src="project2.jpg" class="img-fluid" alt="YouTube Campaign">
+            <h5 class="mt-3">Global YouTube Campaign Report</h5>
+            <p>Designed a detailed Power BI dashboard to analyze global YouTube marketing campaigns and track performance metrics.</p>
+            <a href="https://github.com/sriramya11/FUTURE_DS_01/blob/main/socialmedia%20campgain.png.png" target="_blank" class="btn btn-dark btn-sm">View on GitHub</a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-3">
+            <img src="project3.jpg" class="img-fluid" alt="Inventory Management">
+            <h5 class="mt-3">Inventory Management Dashboard</h5>
+            <p>Created an interactive Power BI dashboard to monitor stock levels, sales, and inventory turnover.</p>
+            <a href="https://github.com/sriramya11" target="_blank" class="btn btn-dark btn-sm">View on GitHub</a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-3">
+            <img src="project4.jpg" class="img-fluid" alt="Customer Segmentation">
+            <h5 class="mt-3">Customer Segmentation & Revenue Analysis</h5>
+            <p>Used SQL to segment customers based on behavior and performed revenue analysis to support business strategies.</p>
+            <a href="https://github.com/sriramya11" target="_blank" class="btn btn-dark btn-sm">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Me</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form action="https://formspree.io/f/yourformid" method="POST" class="p-4 border rounded shadow-sm bg-light">
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="email" name="_replyto" required>
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" name="subject">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+<footer>
+  <p>© 2025 Sri Ramya Eeli | Portfolio</p>
+  <a href="mailto:sriramyaeeli@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+  <a href="https://www.linkedin.com/in/sri-ramya-eeli-39322a291/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://github.com/sriramya11" target="_blank"><i class="fab fa-github"></i></a>
+  <a href="https://www.youtube.com/@Sriramya11" target="_blank"><i class="fab fa-youtube"></i></a>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
